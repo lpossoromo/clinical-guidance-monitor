@@ -6560,5 +6560,22 @@
       "estimatedReadTime": 1,
       "description": "Join this training to lean about eligibility, making referrals, what happens next and alternative sources of funding for care. Friday 11 December from 9.30am."
     }
+  },
+  "content:7ca38c16941852a6": {
+    "id": "content:7ca38c16941852a6",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-web-how-to-update-no-reference-range-settings",
+    "title": "News: EMIS Web: How to update &apos;no reference range&apos; settings",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-11-30",
+    "fetchedDate": "2026-11-30T17:51:13.994Z",
+    "contentHash": "05824d1ec3321b1a",
+    "content": "Manually update EMIS Web settings to manage no reference range for lab reports following national changes.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 16,
+      "estimatedReadTime": 1,
+      "description": "Manually update EMIS Web settings to manage no reference range for lab reports following national changes."
+    }
   }
 }

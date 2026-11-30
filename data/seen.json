@@ -3218,5 +3218,13 @@
     "discovered": "2026-11-30T05:15:39.265Z",
     "publishedDate": "Mon, 30 Nov 2026 00:01:03 +0000",
     "source": "nhs"
+  },
+  "ncl:7ca38c16941852a6": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-web-how-to-update-no-reference-range-settings",
+    "title": "News: EMIS Web: How to update &apos;no reference range&apos; settings",
+    "description": "Manually update EMIS Web settings to manage no reference range for lab reports following national changes.",
+    "discovered": "2026-11-30T17:51:13.993Z",
+    "publishedDate": "Mon, 30 Nov 2026 17:44:37 +0000",
+    "source": "ncl"
   }
 }
