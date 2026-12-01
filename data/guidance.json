@@ -6577,5 +6577,22 @@
       "estimatedReadTime": 1,
       "description": "Manually update EMIS Web settings to manage no reference range for lab reports following national changes."
     }
+  },
+  "content:5c4d840ea09e8e5c": {
+    "id": "content:5c4d840ea09e8e5c",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/clch-update-changes-to-podiatry-surgery-service",
+    "title": "News: CLCH Update: Changes to podiatry surgery service",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-11-30",
+    "fetchedDate": "2026-12-01T08:09:51.733Z",
+    "contentHash": "16d7bdc0143a96d3",
+    "content": "CLCH ends podiatric surgery for Barnet residents. GPs to assist with alternative NHS referrals. Existing plans remain unaffected.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 18,
+      "estimatedReadTime": 1,
+      "description": "CLCH ends podiatric surgery for Barnet residents. GPs to assist with alternative NHS referrals. Existing plans remain unaffected."
+    }
   }
 }

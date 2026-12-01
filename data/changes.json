@@ -4255,5 +4255,16 @@
     "previousHash": null,
     "newHash": "05824d1ec3321b1a",
     "acknowledged": false
+  },
+  "change:1796112591734:5c4d840ea09e8e5c": {
+    "id": "change:1796112591734:5c4d840ea09e8e5c",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/clch-update-changes-to-podiatry-surgery-service",
+    "title": "News: CLCH Update: Changes to podiatry surgery service",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-01T08:09:51.733Z",
+    "previousHash": null,
+    "newHash": "16d7bdc0143a96d3",
+    "acknowledged": false
   }
 }
