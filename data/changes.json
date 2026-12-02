@@ -4266,5 +4266,27 @@
     "previousHash": null,
     "newHash": "16d7bdc0143a96d3",
     "acknowledged": false
+  },
+  "change:1796204868680:7e089b5b9471269c": {
+    "id": "change:1796204868680:7e089b5b9471269c",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-23-27-november-2026",
+    "title": "News: EMIS Global update: 23&#45;27 November 2026",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-02T09:47:48.680Z",
+    "previousHash": null,
+    "newHash": "830057a78b6591d9",
+    "acknowledged": false
+  },
+  "change:1796204868682:c727c7d22866378f": {
+    "id": "change:1796204868682:c727c7d22866378f",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/non-medical-prescribing",
+    "title": "Page: Non&#45;Medical Prescribing",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-02T09:47:48.682Z",
+    "previousHash": null,
+    "newHash": "0d1caadf821b5201",
+    "acknowledged": false
   }
 }

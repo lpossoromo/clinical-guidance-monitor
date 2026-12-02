@@ -3234,5 +3234,21 @@
     "discovered": "2026-12-01T08:09:51.733Z",
     "publishedDate": "Mon, 30 Nov 2026 18:12:21 +0000",
     "source": "ncl"
+  },
+  "ncl:7e089b5b9471269c": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-23-27-november-2026",
+    "title": "News: EMIS Global update: 23&#45;27 November 2026",
+    "description": "See what&#039;s new in EMIS Global.",
+    "discovered": "2026-12-02T09:47:48.680Z",
+    "publishedDate": "Tue, 01 Dec 2026 16:56:05 +0000",
+    "source": "ncl"
+  },
+  "ncl:c727c7d22866378f": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/non-medical-prescribing",
+    "title": "Page: Non&#45;Medical Prescribing",
+    "description": "The West and North London ICB Non-Medical Prescribing Policy supports safe prescribing across NHS commissioned services by setting out clear responsibilities and guidance for effective local governance.",
+    "discovered": "2026-12-02T09:47:48.681Z",
+    "publishedDate": "Tue, 01 Dec 2026 10:47:12 +0000",
+    "source": "ncl"
   }
 }
