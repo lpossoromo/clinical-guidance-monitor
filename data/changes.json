@@ -4288,5 +4288,93 @@
     "previousHash": null,
     "newHash": "0d1caadf821b5201",
     "acknowledged": false
+  },
+  "change:1796306993619:07b24504dff7d9e7": {
+    "id": "change:1796306993619:07b24504dff7d9e7",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/iron-deficiency-management-rfl",
+    "title": "Service: Iron Deficiency Management: RFL",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.619Z",
+    "previousHash": null,
+    "newHash": "6f9f9ed7842dca08",
+    "acknowledged": false
+  },
+  "change:1796306993619:30f242ea43812b2e": {
+    "id": "change:1796306993619:30f242ea43812b2e",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/iron-deficiency-management-wh",
+    "title": "Service: Iron Deficiency Management: WH",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.619Z",
+    "previousHash": null,
+    "newHash": "6f9f9ed7842dca08",
+    "acknowledged": false
+  },
+  "change:1796306993620:ab61cfbe7a0df6a5": {
+    "id": "change:1796306993620:ab61cfbe7a0df6a5",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/enfield-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Enfield Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.620Z",
+    "previousHash": null,
+    "newHash": "422eca67fd8a9e07",
+    "acknowledged": false
+  },
+  "change:1796306993620:c8c3a5fd4dcd91c4": {
+    "id": "change:1796306993620:c8c3a5fd4dcd91c4",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/haringey-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Haringey Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.620Z",
+    "previousHash": null,
+    "newHash": "422eca67fd8a9e07",
+    "acknowledged": false
+  },
+  "change:1796306993620:02c5b7d6593a1b5c": {
+    "id": "change:1796306993620:02c5b7d6593a1b5c",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/islington-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Islington Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.620Z",
+    "previousHash": null,
+    "newHash": "422eca67fd8a9e07",
+    "acknowledged": false
+  },
+  "change:1796306993621:4a9da2e9865e8da6": {
+    "id": "change:1796306993621:4a9da2e9865e8da6",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/camden-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Camden Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.621Z",
+    "previousHash": null,
+    "newHash": "422eca67fd8a9e07",
+    "acknowledged": false
+  },
+  "change:1796306993621:538ee56ddea80183": {
+    "id": "change:1796306993621:538ee56ddea80183",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/barnet-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Barnet Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.621Z",
+    "previousHash": null,
+    "newHash": "422eca67fd8a9e07",
+    "acknowledged": false
+  },
+  "change:1796306993621:a3b49d641ec8cf78": {
+    "id": "change:1796306993621:a3b49d641ec8cf78",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/supporting-better-respiratory-care-across-north-central-london",
+    "title": "News: Supporting better respiratory care across north central London",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-03T14:09:53.621Z",
+    "previousHash": null,
+    "newHash": "ba862f50d9b2e2ad",
+    "acknowledged": false
   }
 }

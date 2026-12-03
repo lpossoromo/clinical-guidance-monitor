@@ -6628,5 +6628,141 @@
       "estimatedReadTime": 1,
       "description": "The West and North London ICB Non-Medical Prescribing Policy supports safe prescribing across NHS commissioned services by setting out clear responsibilities and guidance for effective local governanc"
     }
+  },
+  "content:07b24504dff7d9e7": {
+    "id": "content:07b24504dff7d9e7",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/iron-deficiency-management-rfl",
+    "title": "Service: Iron Deficiency Management: RFL",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-03",
+    "fetchedDate": "2026-12-03T14:09:53.619Z",
+    "contentHash": "6f9f9ed7842dca08",
+    "content": "This service is for non-emergency referrals for iron infusions",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 9,
+      "estimatedReadTime": 1,
+      "description": "This service is for non-emergency referrals for iron infusions"
+    }
+  },
+  "content:30f242ea43812b2e": {
+    "id": "content:30f242ea43812b2e",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/iron-deficiency-management-wh",
+    "title": "Service: Iron Deficiency Management: WH",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-03",
+    "fetchedDate": "2026-12-03T14:09:53.619Z",
+    "contentHash": "6f9f9ed7842dca08",
+    "content": "This service is for non-emergency referrals for iron infusions",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 9,
+      "estimatedReadTime": 1,
+      "description": "This service is for non-emergency referrals for iron infusions"
+    }
+  },
+  "content:ab61cfbe7a0df6a5": {
+    "id": "content:ab61cfbe7a0df6a5",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/enfield-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Enfield Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-02",
+    "fetchedDate": "2026-12-03T14:09:53.620Z",
+    "contentHash": "422eca67fd8a9e07",
+    "content": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 25,
+      "estimatedReadTime": 1,
+      "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others."
+    }
+  },
+  "content:c8c3a5fd4dcd91c4": {
+    "id": "content:c8c3a5fd4dcd91c4",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/haringey-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Haringey Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-02",
+    "fetchedDate": "2026-12-03T14:09:53.620Z",
+    "contentHash": "422eca67fd8a9e07",
+    "content": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 25,
+      "estimatedReadTime": 1,
+      "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others."
+    }
+  },
+  "content:02c5b7d6593a1b5c": {
+    "id": "content:02c5b7d6593a1b5c",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/islington-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Islington Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-02",
+    "fetchedDate": "2026-12-03T14:09:53.620Z",
+    "contentHash": "422eca67fd8a9e07",
+    "content": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 25,
+      "estimatedReadTime": 1,
+      "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others."
+    }
+  },
+  "content:4a9da2e9865e8da6": {
+    "id": "content:4a9da2e9865e8da6",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/camden-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Camden Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-02",
+    "fetchedDate": "2026-12-03T14:09:53.621Z",
+    "contentHash": "422eca67fd8a9e07",
+    "content": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 25,
+      "estimatedReadTime": 1,
+      "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others."
+    }
+  },
+  "content:538ee56ddea80183": {
+    "id": "content:538ee56ddea80183",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/barnet-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Barnet Borough SGLT&#45;2i in CKD Case Session",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-02",
+    "fetchedDate": "2026-12-03T14:09:53.621Z",
+    "contentHash": "422eca67fd8a9e07",
+    "content": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 25,
+      "estimatedReadTime": 1,
+      "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others."
+    }
+  },
+  "content:a3b49d641ec8cf78": {
+    "id": "content:a3b49d641ec8cf78",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/supporting-better-respiratory-care-across-north-central-london",
+    "title": "News: Supporting better respiratory care across north central London",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-02",
+    "fetchedDate": "2026-12-03T14:09:53.621Z",
+    "contentHash": "ba862f50d9b2e2ad",
+    "content": "The NCL Respiratory Clinical Network supports COPD awareness and diagnosis through primary care hubs, strengthening pathways and introducing biologic therapies across north central London.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 24,
+      "estimatedReadTime": 1,
+      "description": "The NCL Respiratory Clinical Network supports COPD awareness and diagnosis through primary care hubs, strengthening pathways and introducing biologic therapies across north central London."
+    }
   }
 }

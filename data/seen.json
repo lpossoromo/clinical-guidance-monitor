@@ -3250,5 +3250,69 @@
     "discovered": "2026-12-02T09:47:48.681Z",
     "publishedDate": "Tue, 01 Dec 2026 10:47:12 +0000",
     "source": "ncl"
+  },
+  "ncl:07b24504dff7d9e7": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/iron-deficiency-management-rfl",
+    "title": "Service: Iron Deficiency Management: RFL",
+    "description": "This service is for non-emergency referrals for iron infusions",
+    "discovered": "2026-12-03T14:09:53.618Z",
+    "publishedDate": "Thu, 03 Dec 2026 11:07:58 +0000",
+    "source": "ncl"
+  },
+  "ncl:30f242ea43812b2e": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/iron-deficiency-management-wh",
+    "title": "Service: Iron Deficiency Management: WH",
+    "description": "This service is for non-emergency referrals for iron infusions",
+    "discovered": "2026-12-03T14:09:53.619Z",
+    "publishedDate": "Thu, 03 Dec 2026 11:07:50 +0000",
+    "source": "ncl"
+  },
+  "ncl:ab61cfbe7a0df6a5": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/enfield-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Enfield Borough SGLT&#45;2i in CKD Case Session",
+    "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "discovered": "2026-12-03T14:09:53.620Z",
+    "publishedDate": "Wed, 02 Dec 2026 17:52:44 +0000",
+    "source": "ncl"
+  },
+  "ncl:c8c3a5fd4dcd91c4": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/haringey-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Haringey Borough SGLT&#45;2i in CKD Case Session",
+    "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "discovered": "2026-12-03T14:09:53.620Z",
+    "publishedDate": "Wed, 02 Dec 2026 17:51:30 +0000",
+    "source": "ncl"
+  },
+  "ncl:02c5b7d6593a1b5c": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/islington-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Islington Borough SGLT&#45;2i in CKD Case Session",
+    "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "discovered": "2026-12-03T14:09:53.620Z",
+    "publishedDate": "Wed, 02 Dec 2026 17:49:45 +0000",
+    "source": "ncl"
+  },
+  "ncl:4a9da2e9865e8da6": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/camden-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Camden Borough SGLT&#45;2i in CKD Case Session",
+    "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "discovered": "2026-12-03T14:09:53.620Z",
+    "publishedDate": "Wed, 02 Dec 2026 17:47:41 +0000",
+    "source": "ncl"
+  },
+  "ncl:538ee56ddea80183": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/barnet-borough-sglt-2i-in-ckd-case-session",
+    "title": "Event: Barnet Borough SGLT&#45;2i in CKD Case Session",
+    "description": "Join this NCL CKD Network session to support flozin prescribing in people living with CKD. Bring cases you&#039;d like advice on, or learn from others.",
+    "discovered": "2026-12-03T14:09:53.621Z",
+    "publishedDate": "Wed, 02 Dec 2026 17:38:54 +0000",
+    "source": "ncl"
+  },
+  "ncl:a3b49d641ec8cf78": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/supporting-better-respiratory-care-across-north-central-london",
+    "title": "News: Supporting better respiratory care across north central London",
+    "description": "The NCL Respiratory Clinical Network supports COPD awareness and diagnosis through primary care hubs, strengthening pathways and introducing biologic therapies across north central London.",
+    "discovered": "2026-12-03T14:09:53.621Z",
+    "publishedDate": "Wed, 02 Dec 2026 11:09:35 +0000",
+    "source": "ncl"
   }
 }
