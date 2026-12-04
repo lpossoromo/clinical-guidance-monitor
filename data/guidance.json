@@ -6764,5 +6764,22 @@
       "estimatedReadTime": 1,
       "description": "The NCL Respiratory Clinical Network supports COPD awareness and diagnosis through primary care hubs, strengthening pathways and introducing biologic therapies across north central London."
     }
+  },
+  "content:90462053864ac12d": {
+    "id": "content:90462053864ac12d",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/ncl-and-nwl-primary-care-conference-2026",
+    "title": "News: NCL and NWL Primary Care Conference 2026",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-04",
+    "fetchedDate": "2026-12-04T20:06:10.068Z",
+    "contentHash": "047343d9c7e5ef94",
+    "content": "The NCL &amp; NWL Primary Care Conference highlighted nursing and AHP roles in neighbourhood-based care and future healthcare delivery.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 19,
+      "estimatedReadTime": 1,
+      "description": "The NCL &amp; NWL Primary Care Conference highlighted nursing and AHP roles in neighbourhood-based care and future healthcare delivery."
+    }
   }
 }

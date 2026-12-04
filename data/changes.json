@@ -4376,5 +4376,16 @@
     "previousHash": null,
     "newHash": "ba862f50d9b2e2ad",
     "acknowledged": false
+  },
+  "change:1796414770068:90462053864ac12d": {
+    "id": "change:1796414770068:90462053864ac12d",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/ncl-and-nwl-primary-care-conference-2026",
+    "title": "News: NCL and NWL Primary Care Conference 2026",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-04T20:06:10.068Z",
+    "previousHash": null,
+    "newHash": "047343d9c7e5ef94",
+    "acknowledged": false
   }
 }
