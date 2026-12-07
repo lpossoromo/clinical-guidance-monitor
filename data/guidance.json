@@ -6781,5 +6781,22 @@
       "estimatedReadTime": 1,
       "description": "The NCL &amp; NWL Primary Care Conference highlighted nursing and AHP roles in neighbourhood-based care and future healthcare delivery."
     }
+  },
+  "content:c5ed7fea5a914448": {
+    "id": "content:c5ed7fea5a914448",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/ncl-training-hub-celebrates-successful-primary-care-conference",
+    "title": "News: NCL Training Hub celebrates successful primary care conference",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-07",
+    "fetchedDate": "2026-12-07T17:55:53.870Z",
+    "contentHash": "bb29f29c3d1fbedd",
+    "content": "The NCL &amp; NWL Primary Care nursing and AHP Conference highlighted neighbourhood care&#039;s future, with key discussions on workforce roles and health initiatives.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 23,
+      "estimatedReadTime": 1,
+      "description": "The NCL &amp; NWL Primary Care nursing and AHP Conference highlighted neighbourhood care&#039;s future, with key discussions on workforce roles and health initiatives."
+    }
   }
 }

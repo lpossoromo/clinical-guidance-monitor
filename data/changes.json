@@ -4387,5 +4387,16 @@
     "previousHash": null,
     "newHash": "047343d9c7e5ef94",
     "acknowledged": false
+  },
+  "change:1796666153870:c5ed7fea5a914448": {
+    "id": "change:1796666153870:c5ed7fea5a914448",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/ncl-training-hub-celebrates-successful-primary-care-conference",
+    "title": "News: NCL Training Hub celebrates successful primary care conference",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-07T17:55:53.870Z",
+    "previousHash": null,
+    "newHash": "bb29f29c3d1fbedd",
+    "acknowledged": false
   }
 }
