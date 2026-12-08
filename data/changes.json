@@ -4398,5 +4398,82 @@
     "previousHash": null,
     "newHash": "bb29f29c3d1fbedd",
     "acknowledged": false
+  },
+  "change:1796750969922:22cd3bb893f95ea1": {
+    "id": "change:1796750969922:22cd3bb893f95ea1",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nw-sw-london-cancer-alliance-launches-be-ready-checklist-to-support-patients",
+    "title": "News: NW &amp; SW London Cancer Alliance launches Be READY Checklist to support patients",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-08T17:29:29.922Z",
+    "previousHash": null,
+    "newHash": "41c5fe5200ce2f79",
+    "acknowledged": false
+  },
+  "change:1796750969922:d36c918a4a07f7c8": {
+    "id": "change:1796750969922:d36c918a4a07f7c8",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/opportunity-nhs-funded-training-pilot-for-newly-qualified-pharmacist-prescribers",
+    "title": "News: Opportunity: NHS funded training pilot for newly qualified pharmacist prescribers",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-08T17:29:29.922Z",
+    "previousHash": null,
+    "newHash": "650b5f85990cb0c1",
+    "acknowledged": false
+  },
+  "change:1796750969922:7868dbc77872e6fa": {
+    "id": "change:1796750969922:7868dbc77872e6fa",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/electronic-fit-note-launched-at-north-west-london-pilot-sites",
+    "title": "News: Electronic fit note launched at north west London pilot sites",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-08T17:29:29.922Z",
+    "previousHash": null,
+    "newHash": "cd15d557b548f896",
+    "acknowledged": false
+  },
+  "change:1796750969922:4955c3c8814d7e50": {
+    "id": "change:1796750969922:4955c3c8814d7e50",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-app-update-changes-to-appointment-booking",
+    "title": "News: NHS App update: Changes to appointment booking",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-08T17:29:29.922Z",
+    "previousHash": null,
+    "newHash": "9063d1c56c5e7c92",
+    "acknowledged": false
+  },
+  "change:1796750969922:c1670aa205e22f8c": {
+    "id": "change:1796750969922:c1670aa205e22f8c",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/enfield-community-gynaecology-service-assessment-investigations-and-treatments",
+    "title": "News: Enfield Community Gynaecology Service: assessment, investigations and treatments",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-08T17:29:29.922Z",
+    "previousHash": null,
+    "newHash": "dc1cd3843df35e2c",
+    "acknowledged": false
+  },
+  "change:1796750969923:8acf2a16d3bd8d5d": {
+    "id": "change:1796750969923:8acf2a16d3bd8d5d",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/rfl-update-inpatient-discharge-letter-redesign-goes-live",
+    "title": "News: RFL update: Inpatient discharge letter redesign goes live",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-08T17:29:29.923Z",
+    "previousHash": null,
+    "newHash": "60fb3fa3272ad8a7",
+    "acknowledged": false
+  },
+  "change:1796750969923:a8182eeb60d2cb7e": {
+    "id": "change:1796750969923:a8182eeb60d2cb7e",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/training-hubs-celebrate-successful-primary-care-conference",
+    "title": "News: Training hubs celebrate successful primary care conference",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-08T17:29:29.923Z",
+    "previousHash": null,
+    "newHash": "980d8510699dbaab",
+    "acknowledged": false
   }
 }

@@ -3330,5 +3330,69 @@
     "discovered": "2026-12-07T17:55:53.870Z",
     "publishedDate": "Mon, 07 Dec 2026 16:30:18 +0000",
     "source": "ncl"
+  },
+  "ncl:22cd3bb893f95ea1": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nw-sw-london-cancer-alliance-launches-be-ready-checklist-to-support-patients",
+    "title": "News: NW &amp; SW London Cancer Alliance launches Be READY Checklist to support patients",
+    "description": "A free online tool designed to support more effective conversations between patients and healthcare professionals and help patients feel more confident and prepared for an appointment to discuss symptoms that could be cancer related.",
+    "discovered": "2026-12-08T17:29:29.921Z",
+    "publishedDate": "Tue, 08 Dec 2026 17:17:22 +0000",
+    "source": "ncl"
+  },
+  "ncl:d36c918a4a07f7c8": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/opportunity-nhs-funded-training-pilot-for-newly-qualified-pharmacist-prescribers",
+    "title": "News: Opportunity: NHS funded training pilot for newly qualified pharmacist prescribers",
+    "description": "The Pharmacist Enhanced Practice Pathway pilot offers enhanced training for newly qualified pharmacist prescribers to support day-to-day patient care. Apply by Sunday 31 January 2027.",
+    "discovered": "2026-12-08T17:29:29.922Z",
+    "publishedDate": "Tue, 08 Dec 2026 17:05:33 +0000",
+    "source": "ncl"
+  },
+  "ncl:7868dbc77872e6fa": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/electronic-fit-note-launched-at-north-west-london-pilot-sites",
+    "title": "News: Electronic fit note launched at north west London pilot sites",
+    "description": "Once a hospital clinician completes the digital fit note, it will be sent electronically to the London Care Record for HCPs and to the Care Information Exchange for patient access. A copy can be printed and provided to the patient where required.",
+    "discovered": "2026-12-08T17:29:29.922Z",
+    "publishedDate": "Tue, 08 Dec 2026 16:43:51 +0000",
+    "source": "ncl"
+  },
+  "ncl:4955c3c8814d7e50": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-app-update-changes-to-appointment-booking",
+    "title": "News: NHS App update: Changes to appointment booking",
+    "description": "Text changes for patients to navigate NHS App more easily",
+    "discovered": "2026-12-08T17:29:29.922Z",
+    "publishedDate": "Tue, 08 Dec 2026 16:43:37 +0000",
+    "source": "ncl"
+  },
+  "ncl:c1670aa205e22f8c": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/enfield-community-gynaecology-service-assessment-investigations-and-treatments",
+    "title": "News: Enfield Community Gynaecology Service: assessment, investigations and treatments",
+    "description": "Access expert care for gynaecological conditions",
+    "discovered": "2026-12-08T17:29:29.922Z",
+    "publishedDate": "Tue, 08 Dec 2026 16:43:24 +0000",
+    "source": "ncl"
+  },
+  "ncl:8acf2a16d3bd8d5d": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/rfl-update-inpatient-discharge-letter-redesign-goes-live",
+    "title": "News: RFL update: Inpatient discharge letter redesign goes live",
+    "description": "The updated letter, introduced on Wednesday 9 December, supports interface guidance by promoting clear communication and appropriate allocation of responsibilities between primary and secondary care. No changes are being made to the discharge workflow used by hospital staff.",
+    "discovered": "2026-12-08T17:29:29.923Z",
+    "publishedDate": "Tue, 08 Dec 2026 15:38:07 +0000",
+    "source": "ncl"
+  },
+  "ncl:a8182eeb60d2cb7e": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/training-hubs-celebrate-successful-primary-care-conference",
+    "title": "News: Training hubs celebrate successful primary care conference",
+    "description": "The NWL and NCL Primary Care nursing and AHP Conference highlighted neighbourhood care&#039;s future, with key discussions on workforce roles and health initiatives.",
+    "discovered": "2026-12-08T17:29:29.923Z",
+    "publishedDate": "Tue, 08 Dec 2026 09:56:00 +0000",
+    "source": "ncl"
+  },
+  "nhs:9ea69f67f23fc9cc": {
+    "url": "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/",
+    "title": "Pioneering NHS scheme to help develop new treatment for bowel cancer patients",
+    "description": "Dozens of patients with advanced bowel cancer are set to take part in a global clinical trial of a new treatment that has the potential to extend their lives, following the expansion of a world-leading NHS programme. The immunotherapy drug, which is given every two to three weeks via an intravenous drip, alongside chemotherapy – [&#8230;]",
+    "discovered": "2026-12-08T17:29:30.247Z",
+    "publishedDate": "Tue, 08 Dec 2026 08:44:16 +0000",
+    "source": "nhs"
   }
 }
