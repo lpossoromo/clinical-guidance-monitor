@@ -3394,5 +3394,21 @@
     "discovered": "2026-12-08T17:29:30.247Z",
     "publishedDate": "Tue, 08 Dec 2026 08:44:16 +0000",
     "source": "nhs"
+  },
+  "ncl:cafac7fc20a49024": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-30-november-4-december",
+    "title": "News: EMIS Global update: 30 November&#45;4 December",
+    "description": "See what&#039;s new in EMIS Global.",
+    "discovered": "2026-12-09T19:43:17.972Z",
+    "publishedDate": "Wed, 09 Dec 2026 10:12:35 +0000",
+    "source": "ncl"
+  },
+  "ncl:238a06bc9e6040af": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cancer-alliance-launches-be-ready-checklist-to-support-patients",
+    "title": "News: Cancer alliance launches Be READY checklist to support patients",
+    "description": "A free online tool designed to support more effective conversations between patients and healthcare professionals and help patients feel more confident and prepared for an appointment to discuss symptoms that could be cancer related.",
+    "discovered": "2026-12-09T19:43:17.973Z",
+    "publishedDate": "Tue, 08 Dec 2026 17:17:22 +0000",
+    "source": "ncl"
   }
 }

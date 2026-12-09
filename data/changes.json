@@ -4475,5 +4475,27 @@
     "previousHash": null,
     "newHash": "980d8510699dbaab",
     "acknowledged": false
+  },
+  "change:1796845397972:cafac7fc20a49024": {
+    "id": "change:1796845397972:cafac7fc20a49024",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-30-november-4-december",
+    "title": "News: EMIS Global update: 30 November&#45;4 December",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-09T19:43:17.972Z",
+    "previousHash": null,
+    "newHash": "830057a78b6591d9",
+    "acknowledged": false
+  },
+  "change:1796845397973:238a06bc9e6040af": {
+    "id": "change:1796845397973:238a06bc9e6040af",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cancer-alliance-launches-be-ready-checklist-to-support-patients",
+    "title": "News: Cancer alliance launches Be READY checklist to support patients",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-09T19:43:17.973Z",
+    "previousHash": null,
+    "newHash": "41c5fe5200ce2f79",
+    "acknowledged": false
   }
 }

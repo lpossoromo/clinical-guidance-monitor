@@ -6917,5 +6917,39 @@
       "estimatedReadTime": 1,
       "description": "The NWL and NCL Primary Care nursing and AHP Conference highlighted neighbourhood care&#039;s future, with key discussions on workforce roles and health initiatives."
     }
+  },
+  "content:cafac7fc20a49024": {
+    "id": "content:cafac7fc20a49024",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-30-november-4-december",
+    "title": "News: EMIS Global update: 30 November&#45;4 December",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-09",
+    "fetchedDate": "2026-12-09T19:43:17.972Z",
+    "contentHash": "830057a78b6591d9",
+    "content": "See what&#039;s new in EMIS Global.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 6,
+      "estimatedReadTime": 1,
+      "description": "See what&#039;s new in EMIS Global."
+    }
+  },
+  "content:238a06bc9e6040af": {
+    "id": "content:238a06bc9e6040af",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cancer-alliance-launches-be-ready-checklist-to-support-patients",
+    "title": "News: Cancer alliance launches Be READY checklist to support patients",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-08",
+    "fetchedDate": "2026-12-09T19:43:17.973Z",
+    "contentHash": "41c5fe5200ce2f79",
+    "content": "A free online tool designed to support more effective conversations between patients and healthcare professionals and help patients feel more confident and prepared for an appointment to discuss symptoms that could be cancer related.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 34,
+      "estimatedReadTime": 1,
+      "description": "A free online tool designed to support more effective conversations between patients and healthcare professionals and help patients feel more confident and prepared for an appointment to discuss sympt"
+    }
   }
 }
