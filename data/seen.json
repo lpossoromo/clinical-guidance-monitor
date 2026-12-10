@@ -3410,5 +3410,13 @@
     "discovered": "2026-12-09T19:43:17.973Z",
     "publishedDate": "Tue, 08 Dec 2026 17:17:22 +0000",
     "source": "ncl"
+  },
+  "ncl:e3cbcb6e74d37288": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/systems-and-facilitation/clinical-system-development",
+    "title": "Page: Clinical System Development",
+    "description": "See what&#039;s new in the November release notes for system changes to EMIS, SystmOne, and Medicus.",
+    "discovered": "2026-12-10T12:09:04.032Z",
+    "publishedDate": "Thu, 10 Dec 2026 09:49:57 +0000",
+    "source": "ncl"
   }
 }

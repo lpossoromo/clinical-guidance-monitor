@@ -4497,5 +4497,16 @@
     "previousHash": null,
     "newHash": "41c5fe5200ce2f79",
     "acknowledged": false
+  },
+  "change:1796904544032:e3cbcb6e74d37288": {
+    "id": "change:1796904544032:e3cbcb6e74d37288",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/systems-and-facilitation/clinical-system-development",
+    "title": "Page: Clinical System Development",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-10T12:09:04.032Z",
+    "previousHash": null,
+    "newHash": "ef71564257ac3fd4",
+    "acknowledged": false
   }
 }
