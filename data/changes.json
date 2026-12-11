@@ -4508,5 +4508,27 @@
     "previousHash": null,
     "newHash": "ef71564257ac3fd4",
     "acknowledged": false
+  },
+  "change:1796978708038:9f1f3deb879bf594": {
+    "id": "change:1796978708038:9f1f3deb879bf594",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cervical-screening-update-guidance-on-ceasing-patients-from-routine-recall",
+    "title": "News: Cervical screening update: Guidance on ceasing patients from routine recall",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-11T08:45:08.038Z",
+    "previousHash": null,
+    "newHash": "97402f03f59036e7",
+    "acknowledged": false
+  },
+  "change:1796978708038:6b402d5d90e1a6f4": {
+    "id": "change:1796978708038:6b402d5d90e1a6f4",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/hillingdon-hospitals-update-unreadable-clinical-correspondence-sent-via-mesh-is-being-resent",
+    "title": "News: Hillingdon Hospitals update: Unreadable clinical correspondence sent via MESH is being resent",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-11T08:45:08.038Z",
+    "previousHash": null,
+    "newHash": "9589972054cc6f9b",
+    "acknowledged": false
   }
 }

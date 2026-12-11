@@ -6968,5 +6968,39 @@
       "estimatedReadTime": 1,
       "description": "See what&#039;s new in the November release notes for system changes to EMIS, SystmOne, and Medicus."
     }
+  },
+  "content:9f1f3deb879bf594": {
+    "id": "content:9f1f3deb879bf594",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cervical-screening-update-guidance-on-ceasing-patients-from-routine-recall",
+    "title": "News: Cervical screening update: Guidance on ceasing patients from routine recall",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-10",
+    "fetchedDate": "2026-12-11T08:45:08.038Z",
+    "contentHash": "97402f03f59036e7",
+    "content": "Share this reminder with colleagues involved in cervical screening, patient records and screening administration.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 14,
+      "estimatedReadTime": 1,
+      "description": "Share this reminder with colleagues involved in cervical screening, patient records and screening administration."
+    }
+  },
+  "content:6b402d5d90e1a6f4": {
+    "id": "content:6b402d5d90e1a6f4",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/hillingdon-hospitals-update-unreadable-clinical-correspondence-sent-via-mesh-is-being-resent",
+    "title": "News: Hillingdon Hospitals update: Unreadable clinical correspondence sent via MESH is being resent",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-10",
+    "fetchedDate": "2026-12-11T08:45:08.038Z",
+    "contentHash": "9589972054cc6f9b",
+    "content": "If you continue to receive unreadable correspondence, or believe an expected replacement has not been received, please contact the THH GP Liaison team at thh.gpliaison@nhs.net with sufficient information to investigate the issue, avoiding unnecessary patient-identifiable information in the email.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 39,
+      "estimatedReadTime": 1,
+      "description": "If you continue to receive unreadable correspondence, or believe an expected replacement has not been received, please contact the THH GP Liaison team at thh.gpliaison@nhs.net with sufficient informat"
+    }
   }
 }

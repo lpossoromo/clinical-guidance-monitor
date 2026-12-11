@@ -3418,5 +3418,21 @@
     "discovered": "2026-12-10T12:09:04.032Z",
     "publishedDate": "Thu, 10 Dec 2026 09:49:57 +0000",
     "source": "ncl"
+  },
+  "ncl:9f1f3deb879bf594": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cervical-screening-update-guidance-on-ceasing-patients-from-routine-recall",
+    "title": "News: Cervical screening update: Guidance on ceasing patients from routine recall",
+    "description": "Share this reminder with colleagues involved in cervical screening, patient records and screening administration.",
+    "discovered": "2026-12-11T08:45:08.037Z",
+    "publishedDate": "Thu, 10 Dec 2026 17:16:39 +0000",
+    "source": "ncl"
+  },
+  "ncl:6b402d5d90e1a6f4": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/hillingdon-hospitals-update-unreadable-clinical-correspondence-sent-via-mesh-is-being-resent",
+    "title": "News: Hillingdon Hospitals update: Unreadable clinical correspondence sent via MESH is being resent",
+    "description": "If you continue to receive unreadable correspondence, or believe an expected replacement has not been received, please contact the THH GP Liaison team at thh.gpliaison@nhs.net with sufficient information to investigate the issue, avoiding unnecessary patient-identifiable information in the email.",
+    "discovered": "2026-12-11T08:45:08.038Z",
+    "publishedDate": "Thu, 10 Dec 2026 17:01:33 +0000",
+    "source": "ncl"
   }
 }
