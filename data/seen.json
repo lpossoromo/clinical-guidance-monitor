@@ -3434,5 +3434,29 @@
     "discovered": "2026-12-11T08:45:08.038Z",
     "publishedDate": "Thu, 10 Dec 2026 17:01:33 +0000",
     "source": "ncl"
+  },
+  "ncl:31bb055372231887": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/behavioural-support-for-obesity-prescribing-programme-1",
+    "title": "Service: Behavioural Support for Obesity Prescribing Programme",
+    "description": "This recently published service page gives details of a nine-month programme of comprehensive support for patients managing weight with tirzepatide treatment, which includes education on nutrition for muscle and metabolic health and promotes sustainable lifestyle habits.",
+    "discovered": "2026-12-12T04:49:07.869Z",
+    "publishedDate": "Fri, 11 Dec 2026 20:10:54 +0000",
+    "source": "ncl"
+  },
+  "ncl:a78bc52fb11c41ec": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/mhra-drug-safety-update-small-increased-risk-of-meningioma-with-certain-progestogen-containing-medicines",
+    "title": "News: MHRA Drug Safety Update: small increased risk of meningioma with certain progestogen containing medicines",
+    "description": "Guidance has been issued for meningioma linked to certain long-term, high-dose progestogen use. Read more for the advice for prescribers.",
+    "discovered": "2026-12-12T04:49:07.870Z",
+    "publishedDate": "Fri, 11 Dec 2026 18:15:18 +0000",
+    "source": "ncl"
+  },
+  "ncl:c7d4cf975f4d08da": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-digital-cyber-security-alert-microsoft-net-vulnerability",
+    "title": "News: NHS Digital cyber security alert: Microsoft .NET vulnerability",
+    "description": "A critical Microsoft .NET vulnerability poses a security risk. WNL IT teams are identifying affected systems and practices must check software dependencies.",
+    "discovered": "2026-12-12T04:49:07.870Z",
+    "publishedDate": "Fri, 11 Dec 2026 12:05:44 +0000",
+    "source": "ncl"
   }
 }

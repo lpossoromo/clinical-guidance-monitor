@@ -7002,5 +7002,56 @@
       "estimatedReadTime": 1,
       "description": "If you continue to receive unreadable correspondence, or believe an expected replacement has not been received, please contact the THH GP Liaison team at thh.gpliaison@nhs.net with sufficient informat"
     }
+  },
+  "content:31bb055372231887": {
+    "id": "content:31bb055372231887",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/behavioural-support-for-obesity-prescribing-programme-1",
+    "title": "Service: Behavioural Support for Obesity Prescribing Programme",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12T04:49:07.869Z",
+    "contentHash": "838b151b3db87529",
+    "content": "This recently published service page gives details of a nine-month programme of comprehensive support for patients managing weight with tirzepatide treatment, which includes education on nutrition for muscle and metabolic health and promotes sustainable lifestyle habits.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 36,
+      "estimatedReadTime": 1,
+      "description": "This recently published service page gives details of a nine-month programme of comprehensive support for patients managing weight with tirzepatide treatment, which includes education on nutrition for"
+    }
+  },
+  "content:a78bc52fb11c41ec": {
+    "id": "content:a78bc52fb11c41ec",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/mhra-drug-safety-update-small-increased-risk-of-meningioma-with-certain-progestogen-containing-medicines",
+    "title": "News: MHRA Drug Safety Update: small increased risk of meningioma with certain progestogen containing medicines",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12T04:49:07.870Z",
+    "contentHash": "5a5019a6212d8983",
+    "content": "Guidance has been issued for meningioma linked to certain long-term, high-dose progestogen use. Read more for the advice for prescribers.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 20,
+      "estimatedReadTime": 1,
+      "description": "Guidance has been issued for meningioma linked to certain long-term, high-dose progestogen use. Read more for the advice for prescribers."
+    }
+  },
+  "content:c7d4cf975f4d08da": {
+    "id": "content:c7d4cf975f4d08da",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-digital-cyber-security-alert-microsoft-net-vulnerability",
+    "title": "News: NHS Digital cyber security alert: Microsoft .NET vulnerability",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12T04:49:07.870Z",
+    "contentHash": "82f0ee5af4f16af3",
+    "content": "A critical Microsoft .NET vulnerability poses a security risk. WNL IT teams are identifying affected systems and practices must check software dependencies.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 22,
+      "estimatedReadTime": 1,
+      "description": "A critical Microsoft .NET vulnerability poses a security risk. WNL IT teams are identifying affected systems and practices must check software dependencies."
+    }
   }
 }
