@@ -7053,5 +7053,39 @@
       "estimatedReadTime": 1,
       "description": "A critical Microsoft .NET vulnerability poses a security risk. WNL IT teams are identifying affected systems and practices must check software dependencies."
     }
+  },
+  "content:1d5f4f10ae333723": {
+    "id": "content:1d5f4f10ae333723",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nmuh-introduces-improvement-to-electronic-hospital-correspondence",
+    "title": "News: NMUH introduces improvement to electronic hospital correspondence",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-14",
+    "fetchedDate": "2026-12-14T23:56:55.883Z",
+    "contentHash": "cb9c74d2e072e55e",
+    "content": "NMUH enhances digital delivery of clinical correspondence to GPs for improved communication and patient care.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 15,
+      "estimatedReadTime": 1,
+      "description": "NMUH enhances digital delivery of clinical correspondence to GPs for improved communication and patient care."
+    }
+  },
+  "content:72bef9349dc90f65": {
+    "id": "content:72bef9349dc90f65",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-7-11-december-2026",
+    "title": "News: EMIS Global update: 7&#45;11 December 2026",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-14",
+    "fetchedDate": "2026-12-14T23:56:55.884Z",
+    "contentHash": "830057a78b6591d9",
+    "content": "See what&#039;s new in EMIS Global.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 6,
+      "estimatedReadTime": 1,
+      "description": "See what&#039;s new in EMIS Global."
+    }
   }
 }

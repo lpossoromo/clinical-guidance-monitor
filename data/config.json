@@ -241,14 +241,14 @@
     }
   },
   "lastRunStats": {
-    "rssPoller": "2026-12-14T02:57:22.657Z",
+    "rssPoller": "2026-12-14T23:56:56.140Z",
     "rssPollerResults": {
       "nice": 0,
-      "ncl": 0,
+      "ncl": 2,
       "nhs": 0,
-      "total": 0
+      "total": 2
     },
     "htmlPoller": "2026-12-14T03:22:40.191Z"
   },
-  "unreadChanges": 431
+  "unreadChanges": 433
 }

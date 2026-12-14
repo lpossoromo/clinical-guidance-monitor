@@ -3458,5 +3458,21 @@
     "discovered": "2026-12-12T04:49:07.870Z",
     "publishedDate": "Fri, 11 Dec 2026 12:05:44 +0000",
     "source": "ncl"
+  },
+  "ncl:1d5f4f10ae333723": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nmuh-introduces-improvement-to-electronic-hospital-correspondence",
+    "title": "News: NMUH introduces improvement to electronic hospital correspondence",
+    "description": "NMUH enhances digital delivery of clinical correspondence to GPs for improved communication and patient care.",
+    "discovered": "2026-12-14T23:56:55.883Z",
+    "publishedDate": "Mon, 14 Dec 2026 15:21:35 +0000",
+    "source": "ncl"
+  },
+  "ncl:72bef9349dc90f65": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-7-11-december-2026",
+    "title": "News: EMIS Global update: 7&#45;11 December 2026",
+    "description": "See what&#039;s new in EMIS Global.",
+    "discovered": "2026-12-14T23:56:55.884Z",
+    "publishedDate": "Mon, 14 Dec 2026 14:52:52 +0000",
+    "source": "ncl"
   }
 }
