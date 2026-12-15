@@ -4585,5 +4585,16 @@
     "previousHash": null,
     "newHash": "830057a78b6591d9",
     "acknowledged": false
+  },
+  "change:1797357816251:7c6e1dc234ae05a7": {
+    "id": "change:1797357816251:7c6e1dc234ae05a7",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/changes-to-bar-global-documents-folder-in-emis-from-21-december",
+    "title": "News: Changes to BAR Global Documents folder in EMIS from 21 December",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-15T18:03:36.251Z",
+    "previousHash": null,
+    "newHash": "e547f7ec6d212fee",
+    "acknowledged": false
   }
 }

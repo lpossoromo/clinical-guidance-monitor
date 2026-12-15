@@ -3474,5 +3474,13 @@
     "discovered": "2026-12-14T23:56:55.884Z",
     "publishedDate": "Mon, 14 Dec 2026 14:52:52 +0000",
     "source": "ncl"
+  },
+  "ncl:7c6e1dc234ae05a7": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/changes-to-bar-global-documents-folder-in-emis-from-21-december",
+    "title": "News: Changes to BAR Global Documents folder in EMIS from 21 December",
+    "description": "The EMIS restructure will introduce specialty-specific folders for easier access to referral forms across WNL ICB.\r\n\r\nFolders in EMIS will be restructured from 21 December to improve access to referral forms by creating specialty-specific folders.",
+    "discovered": "2026-12-15T18:03:36.251Z",
+    "publishedDate": "Tue, 15 Dec 2026 17:45:01 +0000",
+    "source": "ncl"
   }
 }
