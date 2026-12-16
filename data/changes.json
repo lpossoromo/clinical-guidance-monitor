@@ -4618,5 +4618,27 @@
     "previousHash": null,
     "newHash": "fdc96b35bdd4720e",
     "acknowledged": false
+  },
+  "change:1797453434667:a4ad3cb16f7c846b": {
+    "id": "change:1797453434667:a4ad3cb16f7c846b",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/whittington-health-msk-update-digital-physiotherapy-pathways-on-offer-in-2027",
+    "title": "News: Whittington Health MSK update: Digital physiotherapy pathways on offer in 2027",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-16T20:37:14.667Z",
+    "previousHash": null,
+    "newHash": "1592faaff411192f",
+    "acknowledged": false
+  },
+  "change:1797453434667:a1ece05fcceb2560": {
+    "id": "change:1797453434667:a1ece05fcceb2560",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/ncl-prescribing-quality-scheme-pqs/pqs-2026-27-dashboard",
+    "title": "Page: PQS 2026&#45;27 Dashboard",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-16T20:37:14.667Z",
+    "previousHash": null,
+    "newHash": "3f19d1a40e0624d6",
+    "acknowledged": false
   }
 }

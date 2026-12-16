@@ -3498,5 +3498,21 @@
     "discovered": "2026-12-16T10:38:04.699Z",
     "publishedDate": "Tue, 15 Dec 2026 19:10:36 +0000",
     "source": "ncl"
+  },
+  "ncl:a4ad3cb16f7c846b": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/whittington-health-msk-update-digital-physiotherapy-pathways-on-offer-in-2027",
+    "title": "News: Whittington Health MSK update: Digital physiotherapy pathways on offer in 2027",
+    "description": "Whittington Health is expanding its use of digital physiotherapy pathways to improve access to musculoskeletal (MSK) services and reduce waiting times. Depending on presentation and clinical suitability, patients may be offered GetUBetter or Flok.",
+    "discovered": "2026-12-16T20:37:14.667Z",
+    "publishedDate": "Wed, 16 Dec 2026 10:45:38 +0000",
+    "source": "ncl"
+  },
+  "ncl:a1ece05fcceb2560": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/ncl-prescribing-quality-scheme-pqs/pqs-2026-27-dashboard",
+    "title": "Page: PQS 2026&#45;27 Dashboard",
+    "description": "The July to September quarter two dashboard is available. Practices can check their progresss against 2026-27 prescribing targets and benchmark performance against other practices in their primary care network or borough.",
+    "discovered": "2026-12-16T20:37:14.667Z",
+    "publishedDate": "Wed, 16 Dec 2026 14:09:52 +0000",
+    "source": "ncl"
   }
 }
