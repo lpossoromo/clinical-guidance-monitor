@@ -4596,5 +4596,27 @@
     "previousHash": null,
     "newHash": "e547f7ec6d212fee",
     "acknowledged": false
+  },
+  "change:1797417484698:ec2917e291700154": {
+    "id": "change:1797417484698:ec2917e291700154",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/head-and-neck-cancer-referrals-best-practice-for-gps",
+    "title": "Event: Head and Neck Cancer Referrals: Best Practice for GPs",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-16T10:38:04.698Z",
+    "previousHash": null,
+    "newHash": "4dba1d7ab343bdba",
+    "acknowledged": false
+  },
+  "change:1797417484699:5fbf108f3eb9fed8": {
+    "id": "change:1797417484699:5fbf108f3eb9fed8",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/changes-to-bar-global-documents-folder-from-21-december",
+    "title": "News: Changes to BAR Global Documents folder from 21 December",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-16T10:38:04.699Z",
+    "previousHash": null,
+    "newHash": "fdc96b35bdd4720e",
+    "acknowledged": false
   }
 }

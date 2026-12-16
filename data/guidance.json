@@ -7104,5 +7104,39 @@
       "estimatedReadTime": 1,
       "description": "The EMIS restructure will introduce specialty-specific folders for easier access to referral forms across WNL ICB.\r\n\r\nFolders in EMIS will be restructured from 21 December to improve access to referra"
     }
+  },
+  "content:ec2917e291700154": {
+    "id": "content:ec2917e291700154",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/events/head-and-neck-cancer-referrals-best-practice-for-gps",
+    "title": "Event: Head and Neck Cancer Referrals: Best Practice for GPs",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-16T10:38:04.698Z",
+    "contentHash": "4dba1d7ab343bdba",
+    "content": "GPs are invited to join a webinar on best practice for head and neck cancer referrals, covering&nbsp;symptoms and referral guidance. Hosted by the NCL Cancer Alliance on Thursday 14 January, starting at 1pm.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 33,
+      "estimatedReadTime": 1,
+      "description": "GPs are invited to join a webinar on best practice for head and neck cancer referrals, covering&nbsp;symptoms and referral guidance. Hosted by the NCL Cancer Alliance on Thursday 14 January, starting "
+    }
+  },
+  "content:5fbf108f3eb9fed8": {
+    "id": "content:5fbf108f3eb9fed8",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/changes-to-bar-global-documents-folder-from-21-december",
+    "title": "News: Changes to BAR Global Documents folder from 21 December",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-15",
+    "fetchedDate": "2026-12-16T10:38:04.699Z",
+    "contentHash": "fdc96b35bdd4720e",
+    "content": "Specialty-specific folders to replace the referral forms folder in BAR Global Documents to help with end-user find the referral forms they need.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 22,
+      "estimatedReadTime": 1,
+      "description": "Specialty-specific folders to replace the referral forms folder in BAR Global Documents to help with end-user find the referral forms they need."
+    }
   }
 }
