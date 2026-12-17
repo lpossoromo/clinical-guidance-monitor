@@ -7189,5 +7189,22 @@
       "estimatedReadTime": 1,
       "description": "This recently published service page provides details of a 12-week programme for adults and young people, which includes support from trained coaches and tailored sessions to help make positive, lasti"
     }
+  },
+  "content:4a740452261620a7": {
+    "id": "content:4a740452261620a7",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/drug-safety-update-glp-1-medicine-guidance-updates",
+    "title": "News: Drug Safety Update: GLP&#45;1 medicine guidance updates",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-17",
+    "fetchedDate": "2026-12-17T21:38:06.808Z",
+    "contentHash": "b9f9fbadb5dc7714",
+    "content": "The MHRA has updated its guidance on GLP-1 medicines for weight loss and diabetes, including safety risks, drug interactions, pregnancy and contraception. Updates also cover tirzepatide and the newly licensed Orforglipron.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 31,
+      "estimatedReadTime": 1,
+      "description": "The MHRA has updated its guidance on GLP-1 medicines for weight loss and diabetes, including safety risks, drug interactions, pregnancy and contraception. Updates also cover tirzepatide and the newly "
+    }
   }
 }

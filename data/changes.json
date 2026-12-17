@@ -4651,5 +4651,16 @@
     "previousHash": null,
     "newHash": "4c5a2b7c34f8b156",
     "acknowledged": false
+  },
+  "change:1797543486808:4a740452261620a7": {
+    "id": "change:1797543486808:4a740452261620a7",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/drug-safety-update-glp-1-medicine-guidance-updates",
+    "title": "News: Drug Safety Update: GLP&#45;1 medicine guidance updates",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-17T21:38:06.808Z",
+    "previousHash": null,
+    "newHash": "b9f9fbadb5dc7714",
+    "acknowledged": false
   }
 }
