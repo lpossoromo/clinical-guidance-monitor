@@ -4640,5 +4640,16 @@
     "previousHash": null,
     "newHash": "3f19d1a40e0624d6",
     "acknowledged": false
+  },
+  "change:1797509174325:48c23e25931a7794": {
+    "id": "change:1797509174325:48c23e25931a7794",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/weight-management-morelife",
+    "title": "Service: Weight management: Morelife",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-17T12:06:14.325Z",
+    "previousHash": null,
+    "newHash": "4c5a2b7c34f8b156",
+    "acknowledged": false
   }
 }

@@ -3514,5 +3514,13 @@
     "discovered": "2026-12-16T20:37:14.667Z",
     "publishedDate": "Wed, 16 Dec 2026 14:09:52 +0000",
     "source": "ncl"
+  },
+  "ncl:48c23e25931a7794": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/weight-management-morelife",
+    "title": "Service: Weight management: Morelife",
+    "description": "This recently published service page provides details of a 12-week programme for adults and young people, which includes support from trained coaches and tailored sessions to help make positive, lasting changes.",
+    "discovered": "2026-12-17T12:06:14.325Z",
+    "publishedDate": "Thu, 17 Dec 2026 12:05:42 +0000",
+    "source": "ncl"
   }
 }

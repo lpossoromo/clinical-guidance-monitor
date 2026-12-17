@@ -7172,5 +7172,22 @@
       "estimatedReadTime": 1,
       "description": "The July to September quarter two dashboard is available. Practices can check their progresss against 2026-27 prescribing targets and benchmark performance against other practices in their primary car"
     }
+  },
+  "content:48c23e25931a7794": {
+    "id": "content:48c23e25931a7794",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/weight-management-morelife",
+    "title": "Service: Weight management: Morelife",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-17",
+    "fetchedDate": "2026-12-17T12:06:14.325Z",
+    "contentHash": "4c5a2b7c34f8b156",
+    "content": "This recently published service page provides details of a 12-week programme for adults and young people, which includes support from trained coaches and tailored sessions to help make positive, lasting changes.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 31,
+      "estimatedReadTime": 1,
+      "description": "This recently published service page provides details of a 12-week programme for adults and young people, which includes support from trained coaches and tailored sessions to help make positive, lasti"
+    }
   }
 }
