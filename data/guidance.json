@@ -7223,5 +7223,22 @@
       "estimatedReadTime": 1,
       "description": "Child Health Hubs in north west London ensure children receive integrated care closer to home, reducing hospital visits and improving health outcomes. Practices are encouraged to use the Child Health "
     }
+  },
+  "content:f68b9dfe066ccad3": {
+    "id": "content:f68b9dfe066ccad3",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-app-help-and-support-for-staff",
+    "title": "News: NHS App: Help and support for staff",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-18",
+    "fetchedDate": "2026-12-18T17:07:58.754Z",
+    "contentHash": "32927bc8f4d8bf0d",
+    "content": "Discover the latest NHS App resources, guidance and training opportunities designed to help staff confidently support patients.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 17,
+      "estimatedReadTime": 1,
+      "description": "Discover the latest NHS App resources, guidance and training opportunities designed to help staff confidently support patients."
+    }
   }
 }

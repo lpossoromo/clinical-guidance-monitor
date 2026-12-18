@@ -4673,5 +4673,16 @@
     "previousHash": null,
     "newHash": "192553b946db162e",
     "acknowledged": false
+  },
+  "change:1797613678754:f68b9dfe066ccad3": {
+    "id": "change:1797613678754:f68b9dfe066ccad3",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-app-help-and-support-for-staff",
+    "title": "News: NHS App: Help and support for staff",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-18T17:07:58.754Z",
+    "previousHash": null,
+    "newHash": "32927bc8f4d8bf0d",
+    "acknowledged": false
   }
 }
