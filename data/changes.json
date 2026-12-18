@@ -4684,5 +4684,16 @@
     "previousHash": null,
     "newHash": "32927bc8f4d8bf0d",
     "acknowledged": false
+  },
+  "change:1797629195078:ca5b5ba4885fa43b": {
+    "id": "change:1797629195078:ca5b5ba4885fa43b",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nlft-talking-therapies-launches-self-referral-and-integrated-website",
+    "title": "News: NLFT Talking Therapies launches self&#45;referral and integrated website",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-18T21:26:35.078Z",
+    "previousHash": null,
+    "newHash": "beb4b7d361f094fd",
+    "acknowledged": false
   }
 }

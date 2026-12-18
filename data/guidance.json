@@ -7240,5 +7240,22 @@
       "estimatedReadTime": 1,
       "description": "Discover the latest NHS App resources, guidance and training opportunities designed to help staff confidently support patients."
     }
+  },
+  "content:ca5b5ba4885fa43b": {
+    "id": "content:ca5b5ba4885fa43b",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nlft-talking-therapies-launches-self-referral-and-integrated-website",
+    "title": "News: NLFT Talking Therapies launches self&#45;referral and integrated website",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-18",
+    "fetchedDate": "2026-12-18T21:26:35.078Z",
+    "contentHash": "beb4b7d361f094fd",
+    "content": "NLFT Talking Therapies introduces BeSeen, a new self-referral form, and an integrated website for seamless service access across four north central London areas.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 23,
+      "estimatedReadTime": 1,
+      "description": "NLFT Talking Therapies introduces BeSeen, a new self-referral form, and an integrated website for seamless service access across four north central London areas."
+    }
   }
 }

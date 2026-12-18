@@ -241,7 +241,7 @@
     }
   },
   "lastRunStats": {
-    "rssPoller": "2026-12-18T17:07:58.912Z",
+    "rssPoller": "2026-12-18T21:26:35.387Z",
     "rssPollerResults": {
       "nice": 0,
       "ncl": 1,
@@ -250,5 +250,5 @@
     },
     "htmlPoller": "2026-12-18T17:27:02.438Z"
   },
-  "unreadChanges": 442
+  "unreadChanges": 443
 }
