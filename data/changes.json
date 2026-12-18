@@ -4662,5 +4662,16 @@
     "previousHash": null,
     "newHash": "b9f9fbadb5dc7714",
     "acknowledged": false
+  },
+  "change:1797594433736:95a0855743a28ade": {
+    "id": "change:1797594433736:95a0855743a28ade",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/supporting-primary-care-networks-to-set-up-a-child-health-hubs",
+    "title": "News: Supporting primary care networks to set&#45;up a Child Health Hubs",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-18T11:47:13.736Z",
+    "previousHash": null,
+    "newHash": "192553b946db162e",
+    "acknowledged": false
   }
 }
