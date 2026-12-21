@@ -7257,5 +7257,39 @@
       "estimatedReadTime": 1,
       "description": "NLFT Talking Therapies introduces BeSeen, a new self-referral form, and an integrated website for seamless service access across four north central London areas."
     }
+  },
+  "content:43f912c577fee951": {
+    "id": "content:43f912c577fee951",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-14-18-december-2026",
+    "title": "News: EMIS Global update: 14&#45;18 December 2026",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-21",
+    "fetchedDate": "2026-12-21T23:55:11.375Z",
+    "contentHash": "830057a78b6591d9",
+    "content": "See what&#039;s new in EMIS Global.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 6,
+      "estimatedReadTime": 1,
+      "description": "See what&#039;s new in EMIS Global."
+    }
+  },
+  "content:67a4ebadb6cf4ab5": {
+    "id": "content:67a4ebadb6cf4ab5",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/guidance-on-onward-referrals-from-community-providers",
+    "title": "News: Guidance on onward referrals from community providers",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-21",
+    "fetchedDate": "2026-12-21T23:55:11.376Z",
+    "contentHash": "5a2ab6ada8832c10",
+    "content": "Clarification on community referrals for secondary care and GP pathways is now available.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 13,
+      "estimatedReadTime": 1,
+      "description": "Clarification on community referrals for secondary care and GP pathways is now available."
+    }
   }
 }

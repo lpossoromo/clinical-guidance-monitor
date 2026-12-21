@@ -4695,5 +4695,27 @@
     "previousHash": null,
     "newHash": "beb4b7d361f094fd",
     "acknowledged": false
+  },
+  "change:1797897311375:43f912c577fee951": {
+    "id": "change:1797897311375:43f912c577fee951",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/emis-global-update-14-18-december-2026",
+    "title": "News: EMIS Global update: 14&#45;18 December 2026",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-21T23:55:11.375Z",
+    "previousHash": null,
+    "newHash": "830057a78b6591d9",
+    "acknowledged": false
+  },
+  "change:1797897311376:67a4ebadb6cf4ab5": {
+    "id": "change:1797897311376:67a4ebadb6cf4ab5",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/guidance-on-onward-referrals-from-community-providers",
+    "title": "News: Guidance on onward referrals from community providers",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-21T23:55:11.376Z",
+    "previousHash": null,
+    "newHash": "5a2ab6ada8832c10",
+    "acknowledged": false
   }
 }
