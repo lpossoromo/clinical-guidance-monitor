@@ -4728,5 +4728,27 @@
     "previousHash": null,
     "newHash": "192553b946db162e",
     "acknowledged": false
+  },
+  "change:1797979107418:d4582933da5f260a": {
+    "id": "change:1797979107418:d4582933da5f260a",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/north-london-hospice-update-on-changes-to-palliative-care-provision",
+    "title": "News: North London Hospice: Update on changes to palliative care provision",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-22T22:38:27.417Z",
+    "previousHash": null,
+    "newHash": "3a539d707f625f1a",
+    "acknowledged": false
+  },
+  "change:1797979107418:96ccd3735771ed86": {
+    "id": "change:1797979107418:96ccd3735771ed86",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/opportunity-become-a-diabetes-uk-clinical-champion",
+    "title": "News: Opportunity: Become a Diabetes UK clinical champion",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-22T22:38:27.418Z",
+    "previousHash": null,
+    "newHash": "f15d8cd5888ab491",
+    "acknowledged": false
   }
 }

@@ -7308,5 +7308,39 @@
       "estimatedReadTime": 1,
       "description": "Child Health Hubs in north west London ensure children receive integrated care closer to home, reducing hospital visits and improving health outcomes. Practices are encouraged to use the Child Health "
     }
+  },
+  "content:d4582933da5f260a": {
+    "id": "content:d4582933da5f260a",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/north-london-hospice-update-on-changes-to-palliative-care-provision",
+    "title": "News: North London Hospice: Update on changes to palliative care provision",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-22T22:38:27.417Z",
+    "contentHash": "3a539d707f625f1a",
+    "content": "In light of current funding constraints, from Monday 21 December the hospice will no longer be able to provide generalist palliative care or advance care planning services, instead focusing on supporting people with complex and specialist palliative care needs only.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 40,
+      "estimatedReadTime": 1,
+      "description": "In light of current funding constraints, from Monday 21 December the hospice will no longer be able to provide generalist palliative care or advance care planning services, instead focusing on support"
+    }
+  },
+  "content:96ccd3735771ed86": {
+    "id": "content:96ccd3735771ed86",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/opportunity-become-a-diabetes-uk-clinical-champion",
+    "title": "News: Opportunity: Become a Diabetes UK clinical champion",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-22T22:38:27.418Z",
+    "contentHash": "f15d8cd5888ab491",
+    "content": "A free opportunity for healthcare professionals and community leaders from across the UK to develop transferable leadership skills and build a UK-wide support network and local partnerships for action on diabetes. Applications close 14 February 2027.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 36,
+      "estimatedReadTime": 1,
+      "description": "A free opportunity for healthcare professionals and community leaders from across the UK to develop transferable leadership skills and build a UK-wide support network and local partnerships for action"
+    }
   }
 }

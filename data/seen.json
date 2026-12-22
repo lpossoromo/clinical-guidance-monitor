@@ -3578,5 +3578,21 @@
     "discovered": "2026-12-22T13:13:07.116Z",
     "publishedDate": "Fri, 18 Dec 2026 11:10:55 +0000",
     "source": "ncl"
+  },
+  "ncl:d4582933da5f260a": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/north-london-hospice-update-on-changes-to-palliative-care-provision",
+    "title": "News: North London Hospice: Update on changes to palliative care provision",
+    "description": "In light of current funding constraints, from Monday 21 December the hospice will no longer be able to provide generalist palliative care or advance care planning services, instead focusing on supporting people with complex and specialist palliative care needs only.",
+    "discovered": "2026-12-22T22:38:27.417Z",
+    "publishedDate": "Tue, 22 Dec 2026 17:16:26 +0000",
+    "source": "ncl"
+  },
+  "ncl:96ccd3735771ed86": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/opportunity-become-a-diabetes-uk-clinical-champion",
+    "title": "News: Opportunity: Become a Diabetes UK clinical champion",
+    "description": "A free opportunity for healthcare professionals and community leaders from across the UK to develop transferable leadership skills and build a UK-wide support network and local partnerships for action on diabetes. Applications close 14 February 2027.",
+    "discovered": "2026-12-22T22:38:27.418Z",
+    "publishedDate": "Tue, 22 Dec 2026 17:16:52 +0000",
+    "source": "ncl"
   }
 }
