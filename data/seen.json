@@ -3594,5 +3594,29 @@
     "discovered": "2026-12-22T22:38:27.418Z",
     "publishedDate": "Tue, 22 Dec 2026 17:16:52 +0000",
     "source": "ncl"
+  },
+  "ncl:07e39db87766c785": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cnwl-adult-adhd-service-opens-to-new-referrals",
+    "title": "News: CNWL Adult ADHD Service opens to new referrals",
+    "description": "Service welcomes referrals from GP practices for patients with suspected ADHD who may benefit from specialist assessment and, where clinically indicated, treatment. Waiting times currently minimal.",
+    "discovered": "2026-12-23T12:53:52.791Z",
+    "publishedDate": "Wed, 23 Dec 2026 12:33:30 +0000",
+    "source": "ncl"
+  },
+  "ncl:ae75bc494a058a6a": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/expression-of-interest-quality-improvement-project-to-support-proactive-care-plans-for-people-with-learning-disability",
+    "title": "News: Expression of interest: Quality improvement project to support proactive care plans for people with learning disability",
+    "description": "An invitation to primary care networks (PCNs) to participate in a funded quality improvement project running from January to March 2027.&nbsp; Expressions of interest close on Wednesday 6&nbsp;January 2027.",
+    "discovered": "2026-12-23T12:53:52.791Z",
+    "publishedDate": "Wed, 23 Dec 2026 11:57:42 +0000",
+    "source": "ncl"
+  },
+  "ncl:e612a9a77623510c": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/hillingdon-hospital-clarification-on-onward-referrals-from-community-providers",
+    "title": "News: Hillingdon Hospital: Clarification on onward referrals from community providers",
+    "description": "Referrals from community services, such as speech and language therapy or other allied health professionals (AHPs) should go via a GP, unless an agreed intra-specialty referral pathway is already in place.",
+    "discovered": "2026-12-23T12:53:52.792Z",
+    "publishedDate": "Wed, 23 Dec 2026 10:30:20 +0000",
+    "source": "ncl"
   }
 }

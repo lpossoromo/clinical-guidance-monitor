@@ -4750,5 +4750,38 @@
     "previousHash": null,
     "newHash": "f15d8cd5888ab491",
     "acknowledged": false
+  },
+  "change:1798030432791:07e39db87766c785": {
+    "id": "change:1798030432791:07e39db87766c785",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/cnwl-adult-adhd-service-opens-to-new-referrals",
+    "title": "News: CNWL Adult ADHD Service opens to new referrals",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-23T12:53:52.791Z",
+    "previousHash": null,
+    "newHash": "2c2f52be2f1a64d1",
+    "acknowledged": false
+  },
+  "change:1798030432792:ae75bc494a058a6a": {
+    "id": "change:1798030432792:ae75bc494a058a6a",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/expression-of-interest-quality-improvement-project-to-support-proactive-care-plans-for-people-with-learning-disability",
+    "title": "News: Expression of interest: Quality improvement project to support proactive care plans for people with learning disability",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-23T12:53:52.792Z",
+    "previousHash": null,
+    "newHash": "94bc0bf596831801",
+    "acknowledged": false
+  },
+  "change:1798030432792:e612a9a77623510c": {
+    "id": "change:1798030432792:e612a9a77623510c",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/hillingdon-hospital-clarification-on-onward-referrals-from-community-providers",
+    "title": "News: Hillingdon Hospital: Clarification on onward referrals from community providers",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-23T12:53:52.792Z",
+    "previousHash": null,
+    "newHash": "f47b4b83c5050532",
+    "acknowledged": false
   }
 }
