@@ -4783,5 +4783,16 @@
     "previousHash": null,
     "newHash": "f47b4b83c5050532",
     "acknowledged": false
+  },
+  "change:1798585014841:c169a70f3f6b1fd5": {
+    "id": "change:1798585014841:c169a70f3f6b1fd5",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-app-help-patients-get-the-most-out-of-the-app",
+    "title": "News: NHS App: Help patients get the most out of the app",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-29T22:56:54.840Z",
+    "previousHash": null,
+    "newHash": "37f7d86c2691c61d",
+    "acknowledged": false
   }
 }

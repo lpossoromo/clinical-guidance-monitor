@@ -7393,5 +7393,22 @@
       "estimatedReadTime": 1,
       "description": "Referrals from community services, such as speech and language therapy or other allied health professionals (AHPs) should go via a GP, unless an agreed intra-specialty referral pathway is already in p"
     }
+  },
+  "content:c169a70f3f6b1fd5": {
+    "id": "content:c169a70f3f6b1fd5",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/news/nhs-app-help-patients-get-the-most-out-of-the-app",
+    "title": "News: NHS App: Help patients get the most out of the app",
+    "source": "ncl",
+    "type": "article",
+    "publishedDate": "2026-12-29",
+    "fetchedDate": "2026-12-29T22:56:54.840Z",
+    "contentHash": "37f7d86c2691c61d",
+    "content": "WNL ICB has launched a webpage to help patients confidently use the NHS App to manage health tasks and access digital services with with accessible guidance and videos.",
+    "parentUrl": null,
+    "metadata": {
+      "wordCount": 28,
+      "estimatedReadTime": 1,
+      "description": "WNL ICB has launched a webpage to help patients confidently use the NHS App to manage health tasks and access digital services with with accessible guidance and videos."
+    }
   }
 }
