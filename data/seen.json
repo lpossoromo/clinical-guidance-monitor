@@ -3634,5 +3634,13 @@
     "discovered": "2026-12-30T04:15:03.556Z",
     "publishedDate": "Wed, 30 Dec 2026 00:01:31 +0000",
     "source": "nhs"
+  },
+  "ncl:68373642c26a3a11": {
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/henry-healthy-families-right-from-the-start-programme",
+    "title": "Service: HENRY Healthy Families: Right From The Start Programme",
+    "description": "Updated email for referral for this Right From The Start Programme for the under 5s",
+    "discovered": "2026-12-31T22:57:59.696Z",
+    "publishedDate": "Thu, 31 Dec 2026 13:57:45 +0000",
+    "source": "ncl"
   }
 }

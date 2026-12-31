@@ -4794,5 +4794,16 @@
     "previousHash": null,
     "newHash": "37f7d86c2691c61d",
     "acknowledged": false
+  },
+  "change:1798757879696:68373642c26a3a11": {
+    "id": "change:1798757879696:68373642c26a3a11",
+    "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/henry-healthy-families-right-from-the-start-programme",
+    "title": "Service: HENRY Healthy Families: Right From The Start Programme",
+    "source": "ncl",
+    "changeType": "new_guidance",
+    "detectedAt": "2026-12-31T22:57:59.696Z",
+    "previousHash": null,
+    "newHash": "1134550a9112bfd5",
+    "acknowledged": false
   }
 }
